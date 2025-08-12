@@ -1,52 +1,44 @@
-# my-first-website
 # ♻️ Yeşil Döngü – Döngüsel Tasarım Atölyesi
-**Slogan:** *Atığını Tasarıma Dönüştür*  
+**Slogan:** _“Atığını Tasarıma Dönüştür”_
 
-Yeşil Döngü, geri dönüştürülmüş atıkları (ahşap, metal, plastik, kumaş vb.) **tasarım mobilya**, **ev dekorasyonu** ve **küçük aksesuarlar**a dönüştüren yenilikçi bir sosyal girişimdir.  
-Müşteriler hem hazır ürünleri satın alabilir hem de kendi eski eşyalarını getirip **"tasarım dönüşüm"** hizmetinden yararlanabilir.  
+---
 
+## 📌 Proje Tanımı
+**Yeşil Döngü**, geri dönüştürülmüş atıklardan (ahşap, metal, plastik, kumaş vb.) **tasarım mobilya, ev dekorasyonu ve küçük aksesuarlar** üreten yenilikçi bir sosyal girişimdir.  
+Müşteriler iki şekilde hizmet alabilir:
+1. Hazır tasarım ürünleri satın almak.
+2. Kendi eski eşyalarını getirerek “tasarım dönüşüm” hizmetinden yararlanmak.
 
+---
 
-## 🌱 Misyonumuz
-- Atıkları **döngüsel ekonomiye kazandırmak**
-- Tasarımın gücüyle **sürdürülebilir yaşam alanları** yaratmak
-- Yerel üreticiler ve sanatçılarla **ekolojik iş birlikleri** kurmak
+## ❗ Sorun
+- Evlerde ve işletmelerde **atıl durumda bekleyen eşyalar** büyük bir atık sorununa yol açıyor.
+- Mobilya ve dekorasyon sektöründe **sürdürülebilir malzeme kullanımı** yeterince yaygın değil.
+- Tüketicilerin **kişisel bağ kurduğu eşyaları** yeniden değerlendirecek profesyonel bir dönüşüm platformu eksik.
 
+---
 
+## 💡 Çözüm
+Yeşil Döngü:
+- Atıkları **yüksek estetik ve işlevselliğe sahip** tasarım ürünlere dönüştürür.
+- Müşteri odaklı “tasarım dönüşüm” hizmeti sunarak **kişisel hikâyesi olan** eşyaları yeniden hayata kazandırır.
+- Sürdürülebilir üretim ile hem **çevreye katkı sağlar** hem de **ekonomik değer yaratır**.
 
-## 💡 Fikir Özeti
-1. **Geri Dönüşüm + Tasarım:** Atık materyalleri estetik ve işlevsel ürünlere dönüştürme  
-2. **Katılımcı Üretim:** Müşteriler, kendi eski eşyalarını getirip yeniden tasarlatabilir  
-3. **Sosyal Etki:** Yerel atölyeler ve genç tasarımcılarla çalışarak istihdam yaratma  
+---
 
+## 🤖 Yapay Zeka Kullanımı
+Yeşil Döngü, **AI destekli tasarım süreci** ile fark yaratır:
+- **Malzeme Tanıma:** Fotoğraf ile gönderilen eşyaların türünü (ahşap, metal, kumaş vb.) otomatik algılar.
+- **Tasarım Önerileri:** AI, malzeme tipine, boyutuna ve kullanım amacına göre **kişiye özel dönüşüm tasarımları** önerir.
+- **Atık Yönetimi Analizi:** Üretim sürecinde kalan artık parçaları analiz ederek yeni projelerde değerlendirilme oranını artırır.
+- **Trend Tahmini:** Sosyal medya ve piyasa verilerini analiz ederek **popüler renk, desen ve stil** trendlerini tasarım sürecine entegre eder.
 
+---
 
-## ✨ Ürün ve Hizmetler
-- **Tasarım Mobilya:** Masa, sandalye, raf sistemleri  
-- **Ev Dekorasyonu:** Aydınlatma, çerçeve, saksı, duvar panoları  
-- **Aksesuarlar:** Takı, anahtarlık, küçük organizer ürünleri  
-- **Tasarım Dönüşüm Hizmeti:** Eski eşyaların yeniden işlenmesi ve kişiye özel tasarım  
-
-
-
-## 🛠 Üretim Süreci
-1. **Malzeme Toplama:** Atık toplama merkezleri, bağışlar, müşteri teslimleri  
-2. **Tasarım & Planlama:** Profesyonel tasarımcılarla konsept geliştirme  
-3. **Üretim:** Yerel atölyelerde el işçiliği + modern teknikler  
-4. **Satış & Teslim:** Online mağaza, showroom ve pop-up etkinlikler  
-
-
-## 🌍 Sosyal ve Çevresel Katkılar
-- **Atık azaltımı** ve döngüsel ekonomi farkındalığı  
-- Yerel üretimle **karbon ayak izinin düşürülmesi**  
-- **Sanat ve zanaat kültürünün desteklenmesi**
-
-  
-## 📈 Gelecek Planları
-- [ ] **Online tasarım dönüşüm platformu** açmak  
-- [ ] Atölye eğitimleri ile **topluluk katılımını artırmak**  
-- [ ] **Uluslararası tasarım fuarlarında** yer almak 
-
-## 🤝 İş Birlikleri
-Yeşil Döngü; yerel yönetimler, geri dönüşüm firmaları, tasarım okulları ve sürdürülebilirlik STK’ları ile ortak projeler yürütmeyi hedefler.  
-
+## 🛠 Teknoloji Altyapısı
+- **Frontend:** React.js / Next.js
+- **Backend:** Node.js (Express)
+- **AI & ML:** Python (TensorFlow, OpenCV)
+- **Veritabanı:** PostgreSQL
+- **Bulut:** AWS / Google Cloud
+- **Sürdürülebilirlik Takibi:** Özel AI tabanlı veri izleme modülü
